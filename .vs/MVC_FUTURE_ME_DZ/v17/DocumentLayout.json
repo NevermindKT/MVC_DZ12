@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\services\\mailscheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\services\\mailscheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\viewmodels\\messageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\viewmodels\\messageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|c:\\users\\nevermind\\source\\repos\\mvc_future_me_dz\\mvc_future_me_dz\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78DAA13F-F8E6-435B-B4DF-A7AB99053F71}|MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ.csproj|solutionrelative:mvc_future_me_dz\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T17:24:37.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T17:07:53.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Models\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Models\\SmtpSettings.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Models\\SmtpSettings.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Models\\SmtpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:12:07.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\appsettings.json",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\appsettings.json",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\appsettings.json",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T14:10:53.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MailScheduleService.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Services\\MailScheduleService.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Services\\MailScheduleService.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Services\\MailScheduleService.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Services\\MailScheduleService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:52:36.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:40:12.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:24:46.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Models\\Message.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:22:09.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MessageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\ViewModels\\MessageViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\ViewModels\\MessageViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\ViewModels\\MessageViewModel.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\ViewModels\\MessageViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:17:25.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_FUTURE_ME_DZ\\Program.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_FUTURE_ME_DZ\\MVC_FUTURE_ME_DZ\\Program.cs",
+              "RelativeToolTip": "MVC_FUTURE_ME_DZ\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T12:56:33.075Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
